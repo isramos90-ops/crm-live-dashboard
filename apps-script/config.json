@@ -215,6 +215,18 @@
    "so_resultado_do_pv": false,
    "supervisor": "EQUIPE CARTEIRA"
   },
+  "cristian.moraes@grupoglobal.net.br": {
+   "conta_no_pv": true,
+   "equipe": "PV 02 - Equipe Alexandre",
+   "foto": null,
+   "login": "cristian.moraes@grupoglobal.net.br",
+   "nome": "Cristian Eduardo de Moraes",
+   "nome_exibicao": null,
+   "ocultar_da_tv": false,
+   "pv": "PV 02",
+   "so_resultado_do_pv": false,
+   "supervisor": "EQUIPE ALEXANDRE"
+  },
   "daniele.rodrigues@global": {
    "conta_no_pv": true,
    "equipe": "PV 02 - Equipe Carteira",
@@ -310,18 +322,6 @@
    "pv": "PV 03",
    "so_resultado_do_pv": true,
    "supervisor": "EQUIPE DAPHNE"
-  },
-  "evelyn.amanda@global": {
-   "conta_no_pv": true,
-   "equipe": "PV 02 - Equipe Alexandre",
-   "foto": "fotos/pessoas/evelyn.amanda.jpg",
-   "login": "evelyn.amanda@global",
-   "nome": "Evelyn Amanda Nogueira Roberto",
-   "nome_exibicao": null,
-   "ocultar_da_tv": false,
-   "pv": "PV 02",
-   "so_resultado_do_pv": false,
-   "supervisor": "EQUIPE ALEXANDRE"
   },
   "fernanda.valente@global": {
    "conta_no_pv": true,
@@ -466,18 +466,6 @@
    "pv": "PV 03",
    "so_resultado_do_pv": false,
    "supervisor": "EQUIPE MARCOS"
-  },
-  "lucas.rodrigues@global": {
-   "conta_no_pv": true,
-   "equipe": "PV 02 - Equipe Richard",
-   "foto": "fotos/pessoas/lucas.rodrigues.jpg",
-   "login": "lucas.rodrigues@global",
-   "nome": "Lucas Rodrigues",
-   "nome_exibicao": null,
-   "ocultar_da_tv": false,
-   "pv": "PV 02",
-   "so_resultado_do_pv": false,
-   "supervisor": "EQUIPE RICHARD"
   },
   "ludmila.assis@grupoglobal.net.br": {
    "conta_no_pv": true,
