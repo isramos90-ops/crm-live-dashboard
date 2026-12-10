@@ -28,7 +28,7 @@ config/hierarquia_usuarios.xlsx tem a foto salva pelo nome do plano
 (ex: amanda-coimbra.jpg) — o fotos.py também tenta casar pelo nome.
 """
 
-TV_PVS = ["PV 02", "PV 03"]
+TV_PVS = ["PV 02"]  # 2026-12-10: PV 03 retirado da TV a pedido da Isabela
 
 PV_SOMENTE_VISAO_GERAL = set()
 
