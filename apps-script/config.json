@@ -1496,6 +1496,12 @@
    "convertido": true,
    "em_tramite": true
   },
+  "EM MESA": {
+   "atendido": true,
+   "concluido": false,
+   "convertido": true,
+   "em_tramite": true
+  },
   "EM TRAMITE": {
    "atendido": true,
    "concluido": false,
